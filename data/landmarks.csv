@@ -1,0 +1,13 @@
+name,lat,lon,status,note,source
+Slough cluster,51.5225,-0.62,Operating,A dense colocation cluster on the M4 corridor. CBRE reports constrained power here.,CBRE (2026)
+"Stockley Park, Hayes",51.51,-0.447,Operating,"Virtus campus in Hillingdon, one of the boroughs where the grid has been full since 2022.",GLA (2025); TechRadar (2022)
+Park Royal,51.53,-0.27,Operating,"Ark Data Centres on Western Avenue, part of the West London cluster.",TechRadar (2022)
+Docklands,51.511,-0.0025,Operating,Long-established colocation hub in East London and home to major internet exchange sites.,Data Center Map
+"Vantage CWL1, Newport",51.564,-3.033,Operating,"130 MW of IT power, the only operational UK facility above 100 MW.",Savills (2026)
+"DataVita, Airdrie",55.854,-3.942,Operating,"Anchor campus of the Lanarkshire AI Growth Zone, with CoreWeave.",DSIT (29 January 2026)
+"Stellium, Cobalt Park",55.023,-1.52,Operating,"Part of the North East AI Growth Zone, where Stargate UK is expected to take space.",DSIT (17 September 2025)
+Blyth,55.15,-1.52,Planned,North East AI Growth Zone site.,DSIT (17 September 2025)
+Culham Campus,51.6573,-1.229,Planned,"The UK's first AI Growth Zone, with about 100 MW of steady-state power due by mid-2026.",UKAEA; DSIT (January 2025)
+"Prosperity Parc, Anglesey",53.3,-4.61,Planned,North Wales AI Growth Zone site.,DSIT (13 November 2025)
+Trawsfynydd,52.925,-3.948,Planned,North Wales AI Growth Zone site at a former nuclear power station.,DSIT (13 November 2025)
+Bridgend,51.495,-3.55,Planned,South Wales AI Growth Zone site at the former Ford engine plant.,DSIT (20 November 2025)

@@ -1,0 +1,33 @@
+site_id,site,lat,lon,region_id,ai_growth_zone
+inverness,Inverness,57.4778,-4.2247,1,
+aberdeen,Aberdeen,57.1497,-2.0943,1,
+glasgow,Glasgow,55.8642,-4.2518,2,
+edinburgh,Edinburgh,55.9533,-3.1883,2,
+airdrie,"Airdrie, Lanarkshire",55.866,-3.98,2,Lanarkshire
+manchester,Manchester,53.4808,-2.2426,3,
+cobalt,"Cobalt Park, North Tyneside",55.023,-1.518,4,North East
+blyth,"Blyth, Northumberland",55.127,-1.509,4,North East
+teesside,Teesside,54.5742,-1.235,4,
+leeds,Leeds,53.8008,-1.5491,5,
+hull,Hull and the Humber,53.7676,-0.3274,5,
+liverpool,Liverpool,53.4084,-2.9916,6,
+anglesey,"Prosperity Parc, Anglesey",53.3,-4.61,6,North Wales
+trawsfynydd,"Trawsfynydd, Gwynedd",52.925,-3.948,6,North Wales
+cardiff,Cardiff,51.4816,-3.1791,7,
+newport,Newport,51.5842,-2.9977,7,South Wales
+bridgend,Bridgend,51.5043,-3.5769,7,South Wales
+birmingham,Birmingham,52.4862,-1.8904,8,
+nottingham,Nottingham,52.9548,-1.1581,9,
+lincoln,Lincoln,53.2307,-0.5406,9,
+cambridge,Cambridge,52.2053,0.1218,10,
+norwich,Norwich,52.6309,1.2974,10,
+harlow,"Harlow, Essex",51.7727,0.1023,10,
+bristol,Bristol,51.4545,-2.5879,11,
+plymouth,Plymouth,50.3755,-4.1427,11,
+culham,"Culham, Oxfordshire",51.6573,-1.229,12,Oxfordshire
+slough,Slough,51.5105,-0.595,12,
+hayes,"Hayes, West London",51.503,-0.42,12,
+southampton,Southampton,50.9097,-1.4044,12,
+docklands,"Docklands, East London",51.5096,-0.005,13,
+dartford,"Dartford, Kent",51.4462,0.2193,14,
+crawley,"Crawley, West Sussex",51.1091,-0.1872,14,
