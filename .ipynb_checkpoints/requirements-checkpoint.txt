@@ -1,7 +1,0 @@
-streamlit>=1.50
-plotly>=6.0
-pandas>=2.0
-requests>=2.31
-# Only needed to draw DNO licence area boundaries on the map
-pyproj>=3.6
-shapely>=2.0
